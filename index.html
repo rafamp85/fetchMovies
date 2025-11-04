@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>The TV Show App1</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@300;400;500;700&family=Lexend:wght@300;400;500&family=Rubik:wght@300;400;500;700&display=swap">
+        <link rel="stylesheet" href="css/styles.css">
+
+        <script src="https://kit.fontawesome.com/1f48c8b4a9.js" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+    </head>
+    <body>
+        <header>
+            <img src="img/tvm-header-logo.png" alt="Logo TVM" id="logo-tvm">
+            <h2>Cartelera - Shows de la TV</h2>
+        </header>
+        
+        <section class="search-container">
+            <label id="back-label">
+                <i class="fas fa-arrow-left back-icon"></i>
+                Regresar
+            </label>
+            <input type="search" id="shows-search" placeholder="Buscar Shows...">
+            <button id="search-button">Buscar</button>
+        </section>
+
+        <section class="tvshow-grid" id="tvshow-grid">
+
+        </section>
+        <script src="js/main.js"></script>
+    </body>
+</html>

@@ -1,0 +1,152 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+body,
+.tvshow-card,
+input,
+button{
+    font-family: 'Rubik', sans-serif;
+}
+
+header{
+    background-color: #3F3F3F;
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+}
+
+header h2{
+    margin: 0;
+    margin-left: 10px;
+    font-weight: 600;
+    color: #ffffffdb;
+    font-size: 40px;
+}
+
+#logo-tvm {
+    width: 180px;
+    height: auto;
+}
+
+.search-container {
+    text-align: center;
+    margin: 20px 0;
+}
+
+#back-label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #3C948B;
+    cursor: pointer;
+    font-weight: 400;
+}
+
+.back-icon {
+    margin-right: 5px;
+}
+
+#shows-search {
+    width: 200px;
+    padding: 10px;
+    margin-right: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+#search-button {
+    padding: 10px 20px;
+    background-color: #3C948B;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    font-weight: 700;
+    color: #fff;
+}
+
+.tvshow-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    width: 80%;
+    margin: 0 auto;
+}
+
+.tvshow-card {
+    background-color: #f0f0f0f0;
+    border-radius: 20x;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: all 0.25s ease;
+    cursor: pointer;
+}
+
+.tvshow-card:hover {
+    transform: translateY(-5px);
+}
+
+.tvshow-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.tvshow-name {
+    font-size: 1.3em;
+    color: #333;
+    margin: 0;
+    text-transform: capitalize;
+}
+
+.tvshow-types {
+    display: flex;
+}
+
+.tvshow-type {
+    border-radius: 20px;
+    padding: 5px 10px;
+    margin: 5px 5px 5px 0;
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 0.7em;
+    background-color: #2bbaba;
+}
+
+.tvshow-summary-container {
+    display: flex;
+    margin-top: 10px;
+    font-size: 0.9em;
+    color: #555;
+}
+
+.grass {
+    background-color: #78c850;
+}
+
+.poison {
+    background-color: #a040a0;
+}
+
+.tvshow-image-container {
+    flex-shrink: 0;
+}
+
+.tvshow-image {
+    width: 96px;
+    height: 96px;
+}
